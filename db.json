@@ -1,0 +1,15 @@
+{
+  "customers": [
+    {
+      "id": 1,
+      "name": "Rahim Traders",
+      "phone": "01700000001",
+      "email": "rahim@example.com",
+      "address": "Banani, Dhaka",
+      "lastVisitDate": "2026-04-20",
+      "visitStatus": "pending",
+      "notes": "",
+      "updatedAt": "2026-04-20T10:00:00Z"
+    }
+  ]
+}
